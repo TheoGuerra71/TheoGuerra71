@@ -2,10 +2,16 @@
 
 **Engenheiro Full-Stack. Construo produto com IA, do comercial à infraestrutura.**
 
-- 🔭 Trabalhando em: produto com IA (React/Node) e a Olimpíada de Vibe Coding (OBVC/IOOVC)
+- 🔭 Trabalhando em: produto com IA (React/Node)
 - 🚀 Stack principal: React, Next.js, Node.js, TypeScript, PostgreSQL/Supabase, AWS, Go
 - 🎓 Estudando: arquitetura de software e IA aplicada (agentes e skills)
 - 📫 Contato: [LinkedIn](https://www.linkedin.com/in/theo-guerra)
+
+### 🏛️ O que eu construo
+
+**[Olimpíada Brasileira de Vibe Coding](https://obvc.com.br)**: sou cofundador. Competição nacional de construção de software com IA, com inscrição, pagamento e painel do participante. [Conheça o projeto](https://github.com/TheoGuerra71/olimpiada-vibe-coding)
+
+**[Comunidade Vibe Coders](https://comunidadevibecoders.com.br)**: sou cofundador. Comunidade para quem constrói com IA, com conteúdo, produtos, cursos e vagas. [Conheça o projeto](https://github.com/TheoGuerra71/comunidade-vibe-coders)
 
 ### 🛠️ Tecnologias e Ferramentas
 
