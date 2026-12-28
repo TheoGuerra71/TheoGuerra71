@@ -1,4 +1,4 @@
-## Olá, eu sou o Theo Guerra! 👋
+## Eu sou o Theo Guerra! 
 
 **Engenheiro Full-Stack. Construo produto com IA, do comercial à infraestrutura.**
 
